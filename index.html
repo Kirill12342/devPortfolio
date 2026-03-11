@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPortfolio — платформа портфолио программистов</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="container header-wrap">
+            <a href="#" class="logo" aria-label="DevPortfolio">
+                <span class="logo-mark" aria-hidden="true"></span>
+                <span>DevPortfolio</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+
+            <nav class="main-nav" id="mainNav" aria-label="Главное меню">
+                <ul>
+                    <li><a class="active" href="#hero">Главная</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#profile">Разработчики</a></li>
+                    <li><a href="front/pages/login.html">Вход</a></li>
+                    <li><a class="btn btn-primary" href="front/pages/register.html">Создать портфолио</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container hero-grid">
+                <div class="fade">
+                    <h1>Создай профессиональное портфолио программиста</h1>
+                    <p>Покажи свои проекты, навыки и опыт в одном месте. Удобный формат для работодателя и современная подача в clean tech стиле.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="front/pages/register.html">Создать портфолио</a>
+                        <a class="btn btn-outline" href="#portfolio">Посмотреть примеры</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual fade" aria-label="Иллюстрация портфолио">
+                    <div class="screen">
+                        <div class="screen-top">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="screen-body">
+                            <div class="mini-profile">
+                                <div class="mini-avatar"></div>
+                                <div class="bar"><span style="width: 82%"></span></div>
+                                <div class="bar"><span style="width: 60%"></span></div>
+                                <div class="bar"><span style="width: 72%"></span></div>
+                            </div>
+                            <div class="mini-projects">
+                                <p class="code-line">const profile = createPortfolio(user);</p>
+                                <p class="code-line">skills.map(renderSkill);</p>
+                                <p class="code-line">projects.filter(featured);</p>
+                                <p class="code-line">deploy("production");</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="container">
+                <h2 class="section-title fade">Возможности платформы</h2>
+                <p class="section-subtitle fade">Собери резюме разработчика в формате, который удобно читать HR и техлиду: быстро, гибко и безопасно.</p>
+
+                <div class="features-grid">
+                    <article class="feature-card fade">
+                        <h3>Быстрое создание</h3>
+                        <p>Заполни данные и получи готовую страницу портфолио за несколько минут.</p>
+                    </article>
+
+                    <article class="feature-card fade">  
+                        <h3>Гибкая настройка</h3>
+                        <p>Выбирай стиль и акценты, чтобы портфолио соответствовало твоему профилю.</p>
+                    </article>
+
+                    <article class="feature-card fade">                   
+                        <h3>Адаптивный дизайн</h3>
+                        <p>Портфолио корректно отображается на десктопе, планшете и смартфоне.</p>
+                    </article>
+
+                    <article class="feature-card fade">
+                        <h3>Безопасность данных</h3>
+                        <p>Надёжная защита профиля и персональных данных с современными практиками.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="portfolio">
+            <div class="container">
+                <h2 class="section-title fade">Портфолио разработчиков</h2>
+                <p class="section-subtitle fade">Примеры реальных проектов с технологическими стеками и аккуратной подачей кейсов.</p>
+
+                <div class="portfolio-grid">
+                    <article class="project-card fade">
+                        <div class="project-thumb">
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Task Manager App">
+                        </div>
+                        <div class="project-content">
+                            <h3>Task Manager App</h3>
+                            <div class="tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">API</span>
+                            </div>
+                            <a class="btn btn-outline" href="#">Подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade">
+                        <div class="project-thumb">
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80" alt="Game Development">
+                        </div>
+                        <div class="project-content">
+                            <h3>Game Development</h3>
+                            <div class="tags">
+                                <span class="tag">Unity</span>
+                                <span class="tag">C#</span>
+                                <span class="tag">3D</span>
+                            </div>
+                            <a class="btn btn-outline" href="#">Подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade">
+                        <div class="project-thumb">
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="E-Commerce Site">
+                        </div>
+                        <div class="project-content">
+                            <h3>E-Commerce Site</h3>
+                            <div class="tags">
+                                <span class="tag">Vue.js</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">SSR</span>
+                            </div>
+                            <a class="btn btn-outline" href="#">Подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade">
+                        <div class="project-thumb">
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80" alt="Weather App">
+                        </div>
+                        <div class="project-content">
+                            <h3>Weather App</h3>
+                            <div class="tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">API</span>
+                                <span class="tag">PWA</span>
+                            </div>
+                            <a class="btn btn-outline" href="#">Подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade">
+                        <div class="project-thumb">
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80" alt="Blog Platform">
+                        </div>
+                        <div class="project-content">
+                            <h3>Blog Platform</h3>
+                            <div class="tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">MVC</span>
+                            </div>
+                            <a class="btn btn-outline" href="#">Подробнее</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card fade">
+                        <div class="project-thumb">
+                            <img loading="lazy" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80" alt="AI Image Generator">
+                        </div>
+                        <div class="project-content">
+                            <h3>AI Image Generator</h3>
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">TensorFlow</span>
+                                <span class="tag">ML</span>
+                            </div>
+                            <a class="btn btn-outline" href="#">Подробнее</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="profile">
+            <div class="container">
+                <h2 class="section-title fade">Профиль программиста</h2>
+                <p class="section-subtitle fade">Структура страницы разработчика для курсовой: шапка профиля, навыки, проекты и блок "О себе".</p>
+
+                <div class="profile-grid">
+                    <article class="panel fade">
+                        <div class="profile-head">
+                            <div class="profile-main">
+                                <div class="avatar">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="Аватар разработчика">
+                                </div>
+                                <div>
+                                    <div class="profile-name">Алексей Смирнов</div>
+                                    <div class="profile-role">Frontend Developer</div>
+                                </div>
+                            </div>
+                            <a class="btn btn-primary" href="#footer">Связаться</a>
+                        </div>
+
+                        <div class="skills">
+                            <h3>Навыки</h3>
+
+                            <div class="skill">
+                                <div class="skill-row"><span>JavaScript</span><span>92%</span></div>
+                                <div class="bar"><span style="width: 92%"></span></div>
+                            </div>
+
+                            <div class="skill">
+                                <div class="skill-row"><span>Python</span><span>84%</span></div>
+                                <div class="bar"><span style="width: 84%"></span></div>
+                            </div>
+
+                            <div class="skill">
+                                <div class="skill-row"><span>React</span><span>88%</span></div>
+                                <div class="bar"><span style="width: 88%"></span></div>
+                            </div>
+
+                            <div class="skill">
+                                <div class="skill-row"><span>TypeScript</span><span>79%</span></div>
+                                <div class="bar"><span style="width: 79%"></span></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="panel fade">
+                        <div class="profile-projects">
+                            <h3>Проекты</h3>
+                            <div class="profile-projects-grid">
+                                <div class="mini-project-card">
+                                    <strong>CRM Dashboard</strong>
+                                    <div class="tags">
+                                        <span class="tag">React</span>
+                                        <span class="tag">Redux</span>
+                                    </div>
+                                </div>
+                                <div class="mini-project-card">
+                                    <strong>Code Review Tool</strong>
+                                    <div class="tags">
+                                        <span class="tag">Python</span>
+                                        <span class="tag">FastAPI</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about">
+                            <h3>О себе</h3>
+                            <p>Разрабатываю web-приложения с упором на производительность, чистую архитектуру и удобный UX. Люблю превращать сложные бизнес-задачи в понятные интерфейсы и масштабируемые решения.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta" id="cta">
+            <div class="container fade">
+                <h2>Начни создавать своё портфолио уже сегодня</h2>
+                <a class="btn btn-primary" href="#">Создать бесплатно</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <div class="container">
+            <div class="footer-row">
+                <a href="#" class="logo" aria-label="DevPortfolio">
+                    <span class="logo-mark" aria-hidden="true"></span>
+                    <span>DevPortfolio</span>
+                </a>
+
+                <nav class="footer-links" aria-label="Ссылки в футере">
+                    <a href="#features">О платформе</a>
+                    <a href="#">FAQ</a>
+                    <a href="#profile">Разработчики</a>
+                </nav>
+
+                <div class="footer-contacts">
+                    <a href="mailto:contact@devportfolio.io">contact@devportfolio.io</a>
+                    <a href="tel:+79990000000">+7 (999) 000-00-00</a>
+                </div>
+            </div>
+            <p class="copyright">© 2026 DevPortfolio. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
